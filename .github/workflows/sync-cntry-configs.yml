@@ -2,7 +2,7 @@ name: Sync Combined Country VPN Configs (NL, DE, US, PL)
 
 on:
   schedule:
-    - cron: '15 * * * *' # Runs every hour at :15
+    - cron: '6 * * * *' # Runs every hour at :06
   workflow_dispatch:   # Allows manual trigger from the Actions tab
 
 permissions:
