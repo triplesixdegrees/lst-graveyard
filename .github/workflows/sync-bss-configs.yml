@@ -1,4 +1,4 @@
-name: Sync Filtered VPN Configs (NL & DE)
+name: Sync Filtered VPN Configs (BSS - NL, DE, US, PL)
 
 on:
   schedule:
@@ -15,7 +15,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Fetch and filter NL and DE configs
+      - name: Fetch and filter country configs
         run: |
           python3 - << 'EOF'
           import base64
@@ -27,14 +27,28 @@ jobs:
 
           TARGETS = [
               {
-                  "file": "nl-configs.txt",
-                  "title": "# profile-title: 🇳🇱 Netherlands Only | Filtered",
+                  "file": "bss-nl-configs.txt",
+                  "title": "# profile-title: 🇳🇱 Netherlands Only | BSS Filtered",
                   "keywords": ("netherlands", "amsterdam", "🇳🇱"),
               },
               {
-                  "file": "de-configs.txt",
-                  "title": "# profile-title: 🇩🇪 Germany Only | Filtered",
+                  "file": "bss-de-configs.txt",
+                  "title": "# profile-title: 🇩🇪 Germany Only | BSS Filtered",
                   "keywords": ("germany", "frankfurt", "berlin", "munich", "nuremberg", "falkenstein", "🇩🇪"),
+              },
+              {
+                  "file": "bss-us-configs.txt",
+                  "title": "# profile-title: 🇺🇸 United States Only | BSS Filtered",
+                  "keywords": (
+                      "united states", "ashburn", "newark", "chicago", "st louis",
+                      "new york", "los angeles", "dallas", "miami", "seattle", "san jose",
+                      "atlanta", "phoenix", "orem", "🇺🇸"
+                  ),
+              },
+              {
+                  "file": "bss-pl-configs.txt",
+                  "title": "# profile-title: 🇵🇱 Poland Only | BSS Filtered",
+                  "keywords": ("poland", "warsaw", "krakow", "gdansk", "wroclaw", "🇵🇱"),
               },
           ]
 
@@ -82,10 +96,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@://github.com"
 
-          git add nl-configs.txt de-configs.txt
+          git add bss-nl-configs.txt bss-de-configs.txt bss-us-configs.txt bss-pl-configs.txt
           if ! git diff --staged --quiet; then
-            git commit -m "chore: update NL and DE VPN configs"
+            git commit -m "chore: update BSS NL, DE, US, and PL VPN configs"
             git push
           else
-            echo "No changes in NL or DE configs."
+            echo "No changes in any country configs."
           fi
