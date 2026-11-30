@@ -67,7 +67,6 @@ jobs:
                   if not stripped:
                       continue
                   if stripped.startswith("#"):
-                      # Keep metadata headers from the first source only (skipping server count line)
                       if not headers_collected and not stripped.startswith("# Количество:"):
                           headers.append(line)
                   else:
@@ -82,7 +81,7 @@ jobs:
                   else:
                       output_lines.append(h)
 
-              output_lines.append("")  # Blank line separating headers from configs
+              output_lines.append("")
 
               seen = set()
               for stripped in all_lines:
@@ -91,7 +90,8 @@ jobs:
 
                   remark = ""
                   if stripped.startswith("vmess://"):
-                      b64_part = stripped[8:].partition("?").partition("#")
+                      head, _, _ = stripped[8:].partition("?")
+                      b64_part, _, _ = head.partition("#")
                       b64_part += "=" * (-len(b64_part) % 4)
                       try:
                           payload = json.loads(base64.b64decode(b64_part).decode("utf-8", errors="ignore"))
@@ -99,7 +99,8 @@ jobs:
                       except Exception:
                           pass
                   elif "#" in stripped:
-                      remark = urllib.parse.unquote(stripped.partition("#"))
+                      _, _, tag = stripped.partition("#")
+                      remark = urllib.parse.unquote(tag)
 
                   searchable = f"{remark} {urllib.parse.unquote(stripped)}".lower()
                   if any(kw in searchable for kw in country["keywords"]):
