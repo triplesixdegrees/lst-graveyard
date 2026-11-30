@@ -1,0 +1,18 @@
+# profile-title: 🇵🇱 Poland | Full (Black + White Lists)
+# profile-update-interval: 1
+# Date/Time: 2026-11-30 / 15:17 (Moscow)
+# For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://1064d136-0c94-49d3-9370-877aa04c6b67@13.143.141.206:9443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=plgroup.silver-meadow.org&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+vless://1064d136-0c94-49d3-9370-877aa04c6b67@13.143.141.206:9443?type=tcp&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=plgroup.silver-meadow.org#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&alpn=h2%2Chttp%2F1.1&fp=qq#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://e460e7b2-a146-4468-87ed-52510b2caae6@37.235.152.58:9892?security=reality&sni=dl.google.com&fp=qq&pbk=bnRIb3Er1i-K6NGGByCO9UbGfOvu43ZoiK7ulPd1SzU&sid=aabb&type=grpc&serviceName=grpc-tunnel#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://c95e5004-5e09-2710-8f97-1175e96edb3c@136.234.10.229:52006?flow=xtls-rprx-vision&security=tls&sni=uo.budbest.beer&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://7ae9a2a1-c9ea-4863-958e-d16bd1bbdb10@150.251.113.105:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=d8d4ee24&sni=storage.yandexcloud.net#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5BSNI-RU%5D%20storage.yandexcloud.net
