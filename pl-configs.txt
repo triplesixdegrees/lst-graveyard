@@ -1,9 +1,0 @@
-# profile-title: 🇵🇱 Poland | Full (SS, Hy2, Vmess, Trojan, VLESS)
-# profile-update-interval: 1
-# Date/Time: 2026-11-30 / 12:09 (Moscow)
-# For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
-
-vless://1064d136-0c94-49d3-9370-877aa04c6b67@13.143.141.206:9443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=plgroup.silver-meadow.org&fp=firefox&alpn=h2%2Chttp/1.1#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-vless://1064d136-0c94-49d3-9370-877aa04c6b67@13.143.141.206:9443?type=tcp&security=tls&flow=xtls-rprx-vision&fp=firefox&sni=plgroup.silver-meadow.org#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-hysteria2://ac2079f1-483e-42f1-93ae-4bc05e2937cc@31.59.74.181:30443?sni=static60.klangdepot.bid#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
-hysteria2://ac2079f1-483e-42f1-93ae-4bc05e2937cc@31.59.74.181:30443?sni=static60.klangdepot.bid&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
