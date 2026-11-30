@@ -1,0 +1,124 @@
+name: Sync Combined Country VPN Configs (NL, DE, US, PL)
+
+on:
+  schedule:
+    - cron: '15 * * * *' # Runs every hour at :15
+  workflow_dispatch:   # Allows manual trigger from the Actions tab
+
+permissions:
+  contents: write      # Gives the workflow permission to save the output files
+
+jobs:
+  filter-configs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch, merge, and filter country configs
+        run: |
+          python3 - << 'EOF'
+          import base64
+          import json
+          import urllib.parse
+          import urllib.request
+
+          SOURCE_URLS = [
+              "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
+              "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt",
+          ]
+
+          COUNTRIES = [
+              {
+                  "file": "nl-configs.txt",
+                  "title": "# profile-title: 🇳🇱 Netherlands | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "keywords": ("netherlands", "amsterdam", "🇳🇱"),
+              },
+              {
+                  "file": "de-configs.txt",
+                  "title": "# profile-title: 🇩🇪 Germany | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "keywords": ("germany", "frankfurt", "berlin", "munich", "nuremberg", "falkenstein", "🇩🇪"),
+              },
+              {
+                  "file": "us-configs.txt",
+                  "title": "# profile-title: 🇺🇸 United States | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "keywords": (
+                      "united states", "ashburn", "newark", "chicago", "st louis",
+                      "new york", "los angeles", "dallas", "miami", "seattle", "san jose",
+                      "atlanta", "phoenix", "orem", "columbus", "secaucus", "🇺🇸"
+                  ),
+              },
+              {
+                  "file": "pl-configs.txt",
+                  "title": "# profile-title: 🇵🇱 Poland | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "keywords": ("poland", "warsaw", "krakow", "gdansk", "wroclaw", "🇵🇱"),
+              },
+          ]
+
+          all_lines = []
+          headers = []
+          headers_collected = False
+
+          for url in SOURCE_URLS:
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              raw_text = urllib.request.urlopen(req).read().decode("utf-8", errors="ignore")
+              for line in raw_text.splitlines():
+                  stripped = line.strip()
+                  if not stripped:
+                      continue
+                  if stripped.startswith("#"):
+                      # Keep metadata headers from the first source only (skipping server count line)
+                      if not headers_collected and not stripped.startswith("# Количество:"):
+                          headers.append(line)
+                  else:
+                      all_lines.append(stripped)
+              headers_collected = True
+
+          for country in COUNTRIES:
+              output_lines = []
+              for h in headers:
+                  if h.startswith("# profile-title:"):
+                      output_lines.append(country["title"])
+                  else:
+                      output_lines.append(h)
+
+              output_lines.append("")  # Blank line separating headers from configs
+
+              seen = set()
+              for stripped in all_lines:
+                  if stripped in seen:
+                      continue
+
+                  remark = ""
+                  if stripped.startswith("vmess://"):
+                      b64_part = stripped[8:].partition("?").partition("#")
+                      b64_part += "=" * (-len(b64_part) % 4)
+                      try:
+                          payload = json.loads(base64.b64decode(b64_part).decode("utf-8", errors="ignore"))
+                          remark = str(payload.get("ps", ""))
+                      except Exception:
+                          pass
+                  elif "#" in stripped:
+                      remark = urllib.parse.unquote(stripped.partition("#"))
+
+                  searchable = f"{remark} {urllib.parse.unquote(stripped)}".lower()
+                  if any(kw in searchable for kw in country["keywords"]):
+                      seen.add(stripped)
+                      output_lines.append(stripped)
+
+              with open(country["file"], "w", encoding="utf-8") as f:
+                  f.write("\n".join(output_lines) + "\n")
+          EOF
+
+      - name: Commit and push updated lists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@://github.com"
+
+          git add nl-configs.txt de-configs.txt us-configs.txt pl-configs.txt
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update combined NL, DE, US, and PL VPN configs"
+            git push
+          else
+            echo "No changes in any country configs."
+          fi
