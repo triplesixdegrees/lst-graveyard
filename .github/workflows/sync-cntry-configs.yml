@@ -26,22 +26,24 @@ jobs:
           SOURCE_URLS = [
               "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
               "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt",
+              "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
+              "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt",
           ]
 
           COUNTRIES = [
               {
                   "file": "nl-configs.txt",
-                  "title": "# profile-title: 🇳🇱 Netherlands | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "title": "# profile-title: 🇳🇱 Netherlands | Full (Black + White Lists)",
                   "keywords": ("netherlands", "amsterdam", "🇳🇱"),
               },
               {
                   "file": "de-configs.txt",
-                  "title": "# profile-title: 🇩🇪 Germany | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "title": "# profile-title: 🇩🇪 Germany | Full (Black + White Lists)",
                   "keywords": ("germany", "frankfurt", "berlin", "munich", "nuremberg", "falkenstein", "🇩🇪"),
               },
               {
                   "file": "us-configs.txt",
-                  "title": "# profile-title: 🇺🇸 United States | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "title": "# profile-title: 🇺🇸 United States | Full (Black + White Lists)",
                   "keywords": (
                       "united states", "ashburn", "newark", "chicago", "st louis",
                       "new york", "los angeles", "dallas", "miami", "seattle", "san jose",
@@ -50,7 +52,7 @@ jobs:
               },
               {
                   "file": "pl-configs.txt",
-                  "title": "# profile-title: 🇵🇱 Poland | Full (SS, Hy2, Vmess, Trojan, VLESS)",
+                  "title": "# profile-title: 🇵🇱 Poland | Full (Black + White Lists)",
                   "keywords": ("poland", "warsaw", "krakow", "gdansk", "wroclaw", "🇵🇱"),
               },
           ]
