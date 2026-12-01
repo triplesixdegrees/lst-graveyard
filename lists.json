@@ -63,6 +63,18 @@
       "source": "triplesixdegrees/lst-graveyard",
       "source_name": "triplesixdegrees/lst-graveyard",
       "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:apple",
+      "kind": "domains",
+      "name_ru": "Apple",
+      "file": "metacubex/domains/apple.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
     }
   ]
 }
