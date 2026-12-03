@@ -17,196 +17,196 @@ jobs:
   runs-on: ubuntu-latest
   timeout-minutes: 5
 
-steps:
-  - name: Checkout repository
-    uses: actions/checkout@v4
-
-  - name: Fetch, merge, and filter country configs
-    run: |
-      python3 - << 'EOF'
-      import base64
-      import json
-      import re
-      import time
-      import urllib.parse
-      import urllib.request
-      from concurrent.futures import ThreadPoolExecutor
-
-      SOURCE_URLS = [
-          "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
-          "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt",
-          "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
-          "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt",
-      ]
-
-      COUNTRIES = [
-          {
-              "file": "nl-configs.txt",
-              "title": "# profile-title: 🇳🇱 Netherlands | Full (Black + White Lists)",
-              "keywords": ("netherlands", "amsterdam", "🇳🇱"),
-          },
-          {
-              "file": "de-configs.txt",
-              "title": "# profile-title: 🇩🇪 Germany | Full (Black + White Lists)",
-              "keywords": ("germany", "frankfurt", "berlin", "munich", "nuremberg", "falkenstein", "🇩🇪"),
-          },
-          {
-              "file": "us-configs.txt",
-              "title": "# profile-title: 🇺🇸 United States | Full (Black + White Lists)",
-              "keywords": (
-                  "united states", "ashburn", "newark", "chicago", "st louis",
-                  "new york", "los angeles", "dallas", "miami", "seattle",
-                  "san jose", "atlanta", "phoenix", "orem", "columbus",
-                  "secaucus", "🇺🇸"
-              ),
-          },
-          {
-              "file": "pl-configs.txt",
-              "title": "# profile-title: 🇵🇱 Poland | Full (Black + White Lists)",
-              "keywords": ("poland", "warsaw", "krakow", "gdansk", "wroclaw", "🇵🇱"),
-          },
-      ]
-
-      USER_AGENT = "Mozilla/5.0 (compatible; VPNConfigUpdater/1.0)"
-      TIMEOUT = 25
-      RETRIES = 3
-
-      def fetch_source(url):
-          for attempt in range(RETRIES):
-              try:
-                  req = urllib.request.Request(
-                      url,
-                      headers={"User-Agent": USER_AGENT}
-                  )
-                  with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
-                      return response.read().decode("utf-8", errors="replace")
-              except Exception as exc:
-                  if attempt == RETRIES - 1:
-                      raise RuntimeError(
-                          f"Failed to download {url}: {exc}"
-                      ) from exc
-                  time.sleep(2 ** attempt)
-
-      # Download all sources concurrently.
-      with ThreadPoolExecutor(max_workers=len(SOURCE_URLS)) as executor:
-          source_texts = list(executor.map(fetch_source, SOURCE_URLS))
-
-      # Collect headers and globally deduplicate configuration lines.
-      headers = []
-      all_lines = []
-      seen_lines = set()
-
-      for source_index, raw_text in enumerate(source_texts):
-          for line in raw_text.splitlines():
-              stripped = line.strip()
-
-              if not stripped:
-                  continue
-
-              if stripped.startswith("#"):
-                  if source_index == 0 and not stripped.startswith("# Количество:"):
-                      headers.append(line)
-                  continue
-
-              if stripped not in seen_lines:
-                  seen_lines.add(stripped)
-                  all_lines.append(stripped)
-
-      # Prepare each configuration once for all country filters.
-      def prepare_config(line):
-          remark = ""
-
-          if line.startswith("vmess://"):
-              encoded = line[8:].split("?", 1)[0].split("#", 1)[0]
-              encoded += "=" * (-len(encoded) % 4)
-
-              try:
-                  payload = json.loads(
-                      base64.urlsafe_b64decode(encoded).decode(
-                          "utf-8", errors="replace"
-                      )
-                  )
-                  remark = str(payload.get("ps", ""))
-              except (ValueError, TypeError, json.JSONDecodeError):
-                  pass
-
-          # Extract URL fragment/name for other protocols.
-          if not remark and "#" in line:
-              remark = urllib.parse.unquote(
-                  line.rsplit("#", 1)[1]
-              )
-
-          decoded_line = urllib.parse.unquote(line)
-
-          searchable = f"{remark} {decoded_line}".casefold()
-
-          # Normalize separators to catch Anycast-IP, Anycast IP,
-          # Anycast_IP and other capitalization variations.
-          normalized = re.sub(r"[^a-z0-9]", "", searchable)
-
-          if "anycastip" in normalized:
-              return line, None
-
-          return line, searchable
-
-      prepared_configs = [
-          prepare_config(line) for line in all_lines
-      ]
-
-      # Filter and generate country files.
-      for country in COUNTRIES:
-          output_lines = []
-
-          for header in headers:
-              if header.startswith("# profile-title:"):
-                  output_lines.append(country["title"])
-              else:
-                  output_lines.append(header)
-
-          output_lines.append("")
-
-          keywords = tuple(
-              keyword.casefold() for keyword in country["keywords"]
-          )
-
-          matched = 0
-
-          for line, searchable in prepared_configs:
-              if searchable is None:
-                  continue
-
-              if any(keyword in searchable for keyword in keywords):
-                  output_lines.append(line)
-                  matched += 1
-
-          with open(country["file"], "w", encoding="utf-8") as output:
-              output.write("\n".join(output_lines) + "\n")
-
-          print(
-              f'{country["file"]}: {matched} configurations'
-          )
-
-      excluded = sum(
-          1 for _, searchable in prepared_configs
-          if searchable is None
-      )
-
-      print(f"Total unique configurations: {len(all_lines)}")
-      print(f"Excluded Anycast-IP configurations: {excluded}")
-      print("All country configurations generated successfully.")
-
-      EOF
-
-  - name: Commit and push updated lists
-    run: |
-      git config user.name "github-actions[bot]"
-      git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-      git add nl-configs.txt de-configs.txt us-configs.txt pl-configs.txt
-
-      if ! git diff --staged --quiet; then
-        git commit -m "chore: update combined NL, DE, US, and PL VPN configs"
-        git push
-      else
-        echo "No changes in any country configs."
-      fi
+  steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+  
+    - name: Fetch, merge, and filter country configs
+      run: |
+        python3 - << 'EOF'
+        import base64
+        import json
+        import re
+        import time
+        import urllib.parse
+        import urllib.request
+        from concurrent.futures import ThreadPoolExecutor
+  
+        SOURCE_URLS = [
+            "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
+            "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt",
+            "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
+            "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt",
+        ]
+  
+        COUNTRIES = [
+            {
+                "file": "nl-configs.txt",
+                "title": "# profile-title: 🇳🇱 Netherlands | Full (Black + White Lists)",
+                "keywords": ("netherlands", "amsterdam", "🇳🇱"),
+            },
+            {
+                "file": "de-configs.txt",
+                "title": "# profile-title: 🇩🇪 Germany | Full (Black + White Lists)",
+                "keywords": ("germany", "frankfurt", "berlin", "munich", "nuremberg", "falkenstein", "🇩🇪"),
+            },
+            {
+                "file": "us-configs.txt",
+                "title": "# profile-title: 🇺🇸 United States | Full (Black + White Lists)",
+                "keywords": (
+                    "united states", "ashburn", "newark", "chicago", "st louis",
+                    "new york", "los angeles", "dallas", "miami", "seattle",
+                    "san jose", "atlanta", "phoenix", "orem", "columbus",
+                    "secaucus", "🇺🇸"
+                ),
+            },
+            {
+                "file": "pl-configs.txt",
+                "title": "# profile-title: 🇵🇱 Poland | Full (Black + White Lists)",
+                "keywords": ("poland", "warsaw", "krakow", "gdansk", "wroclaw", "🇵🇱"),
+            },
+        ]
+  
+        USER_AGENT = "Mozilla/5.0 (compatible; VPNConfigUpdater/1.0)"
+        TIMEOUT = 25
+        RETRIES = 3
+  
+        def fetch_source(url):
+            for attempt in range(RETRIES):
+                try:
+                    req = urllib.request.Request(
+                        url,
+                        headers={"User-Agent": USER_AGENT}
+                    )
+                    with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
+                        return response.read().decode("utf-8", errors="replace")
+                except Exception as exc:
+                    if attempt == RETRIES - 1:
+                        raise RuntimeError(
+                            f"Failed to download {url}: {exc}"
+                        ) from exc
+                    time.sleep(2 ** attempt)
+  
+        # Download all sources concurrently.
+        with ThreadPoolExecutor(max_workers=len(SOURCE_URLS)) as executor:
+            source_texts = list(executor.map(fetch_source, SOURCE_URLS))
+  
+        # Collect headers and globally deduplicate configuration lines.
+        headers = []
+        all_lines = []
+        seen_lines = set()
+  
+        for source_index, raw_text in enumerate(source_texts):
+            for line in raw_text.splitlines():
+                stripped = line.strip()
+  
+                if not stripped:
+                    continue
+  
+                if stripped.startswith("#"):
+                    if source_index == 0 and not stripped.startswith("# Количество:"):
+                        headers.append(line)
+                    continue
+  
+                if stripped not in seen_lines:
+                    seen_lines.add(stripped)
+                    all_lines.append(stripped)
+  
+        # Prepare each configuration once for all country filters.
+        def prepare_config(line):
+            remark = ""
+  
+            if line.startswith("vmess://"):
+                encoded = line[8:].split("?", 1)[0].split("#", 1)[0]
+                encoded += "=" * (-len(encoded) % 4)
+  
+                try:
+                    payload = json.loads(
+                        base64.urlsafe_b64decode(encoded).decode(
+                            "utf-8", errors="replace"
+                        )
+                    )
+                    remark = str(payload.get("ps", ""))
+                except (ValueError, TypeError, json.JSONDecodeError):
+                    pass
+  
+            # Extract URL fragment/name for other protocols.
+            if not remark and "#" in line:
+                remark = urllib.parse.unquote(
+                    line.rsplit("#", 1)[1]
+                )
+  
+            decoded_line = urllib.parse.unquote(line)
+  
+            searchable = f"{remark} {decoded_line}".casefold()
+  
+            # Normalize separators to catch Anycast-IP, Anycast IP,
+            # Anycast_IP and other capitalization variations.
+            normalized = re.sub(r"[^a-z0-9]", "", searchable)
+  
+            if "anycastip" in normalized:
+                return line, None
+  
+            return line, searchable
+  
+        prepared_configs = [
+            prepare_config(line) for line in all_lines
+        ]
+  
+        # Filter and generate country files.
+        for country in COUNTRIES:
+            output_lines = []
+  
+            for header in headers:
+                if header.startswith("# profile-title:"):
+                    output_lines.append(country["title"])
+                else:
+                    output_lines.append(header)
+  
+            output_lines.append("")
+  
+            keywords = tuple(
+                keyword.casefold() for keyword in country["keywords"]
+            )
+  
+            matched = 0
+  
+            for line, searchable in prepared_configs:
+                if searchable is None:
+                    continue
+  
+                if any(keyword in searchable for keyword in keywords):
+                    output_lines.append(line)
+                    matched += 1
+  
+            with open(country["file"], "w", encoding="utf-8") as output:
+                output.write("\n".join(output_lines) + "\n")
+  
+            print(
+                f'{country["file"]}: {matched} configurations'
+            )
+  
+        excluded = sum(
+            1 for _, searchable in prepared_configs
+            if searchable is None
+        )
+  
+        print(f"Total unique configurations: {len(all_lines)}")
+        print(f"Excluded Anycast-IP configurations: {excluded}")
+        print("All country configurations generated successfully.")
+  
+        EOF
+  
+    - name: Commit and push updated lists
+      run: |
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+  
+        git add nl-configs.txt de-configs.txt us-configs.txt pl-configs.txt
+  
+        if ! git diff --staged --quiet; then
+          git commit -m "chore: update combined NL, DE, US, and PL VPN configs"
+          git push
+        else
+          echo "No changes in any country configs."
+        fi
