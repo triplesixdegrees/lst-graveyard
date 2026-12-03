@@ -1,0 +1,18 @@
+# profile-title: 🇵🇱 Poland | Full (Black + White Lists)
+# profile-update-interval: 1
+# Date/Time: 2026-12-03 / 11:17 (Moscow)
+# For more info and VPN-configs - visit: www.github.com/igareck/vpn-configs-for-russia
+
+vless://081b1a86-83ec-4f01-be1d-9f768cc8edf8@189.74.116.15:443?flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?alpn=h2&security=tls&serviceName=grpc&sni=img.dotameridian.com&type=grpc&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?alpn=h2&security=tls&serviceName=grpc&sni=img.dotameridian.com&type=grpc&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?alpn=h2&security=tls&serviceName=grpc&sni=img.dotameridian.com&type=grpc&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?encryption=none&security=tls&serviceName=grpc&sni=img.dotameridian.com&type=grpc&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?encryption=none&security=tls&serviceName=grpc&sni=img.dotameridian.com&type=grpc&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?encryption=none&security=tls&serviceName=grpc&sni=img.dotameridian.com&type=grpc&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?security=tls&serviceName=grpc&sni=img.dotameridian.com&type=grpc&fp=random#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?security=tls&sni=img.dotameridian.com&alpn=h2&type=grpc&serviceName=grpc&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?security=tls&sni=img.dotameridian.com&alpn=h2&type=grpc&serviceName=grpc&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://885057ba-c652-4746-b828-531aec1d5e20@186.246.0.145:9470?type=grpc&security=tls&fp=edge&sni=img.dotameridian.com&serviceName=grpc#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://a39d759f-e24f-4be1-b6d4-2829c40a7621@157.22.192.226:8445?security=reality&pbk=KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U&fp=chrome&flow=xtls-rprx-vision&sni=cdn.pl9.h1clayd.click&sid=022706ea9525069e#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://fac56a32-99c9-4a99-b617-2226513bc733@189.74.116.15:443?flow=xtls-rprx-vision&security=reality&sni=api.mediatropa.cc&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
