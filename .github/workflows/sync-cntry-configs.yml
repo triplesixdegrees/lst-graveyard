@@ -1,21 +1,21 @@
 name: Sync Combined Country VPN Configs (NL, DE, US, PL)
 
 on:
-schedule:
-- cron: '6 * * * *' # Every hour at :06
-workflow_dispatch:
+  schedule:
+  - cron: '6 * * * *' # Every hour at :06
+  workflow_dispatch:
 
 permissions:
-contents: write
+  contents: write
 
 concurrency:
-group: sync-country-vpn-configs
-cancel-in-progress: false
+  group: sync-country-vpn-configs
+  cancel-in-progress: false
 
 jobs:
-filter-configs:
-runs-on: ubuntu-latest
-timeout-minutes: 5
+  filter-configs:
+  runs-on: ubuntu-latest
+  timeout-minutes: 5
 
 steps:
   - name: Checkout repository
