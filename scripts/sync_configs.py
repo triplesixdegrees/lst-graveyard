@@ -16,6 +16,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -58,7 +59,7 @@ COUNTRIES = [
     },
 ]
 
-USER_AGENT = "VPNConfigUpdater/3.0 (GitHub Actions scheduled sync)"
+USER_AGENT = "VPNConfigUpdater/3.1 (GitHub Actions scheduled sync)"
 TIMEOUT = 20
 RETRIES = 3
 MAX_WORKERS = min(8, len(SOURCE_URLS))
@@ -115,11 +116,20 @@ def fetch_source(url: str, etag: str | None) -> dict:
             if exc.code not in (408, 425, 429, 500, 502, 503, 504) or attempt == RETRIES - 1:
                 return {"url": url, "error": f"HTTP {exc.code}"}
             retry_after = exc.headers.get("Retry-After")
-            try:
-                delay = min(10, max(1, int(retry_after))) if retry_after else 2 ** attempt
-            except ValueError:
-                delay = 2 ** attempt
-            time.sleep(delay)
+            delay = 2 ** attempt
+            if retry_after:
+                try:
+                    delay = max(1, int(retry_after))
+                except ValueError:
+                    # Retry-After may also be an HTTP date, not just seconds.
+                    try:
+                        retry_at = parsedate_to_datetime(retry_after)
+                        if retry_at.tzinfo is None:
+                            retry_at = retry_at.replace(tzinfo=timezone.utc)
+                        delay = max(1, int((retry_at - datetime.now(timezone.utc)).total_seconds()))
+                    except (TypeError, ValueError, OverflowError):
+                        pass
+            time.sleep(min(10, delay))
         except Exception as exc:
             if attempt == RETRIES - 1:
                 return {"url": url, "error": f"{type(exc).__name__}: {exc}"}
@@ -243,6 +253,10 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
         raise RuntimeError(
             f"{country['file']}: only {count} matches (minimum: {minimum}); refusing to replace output"
         )
+    try:
+        previous_count = int(previous_count) if previous_count is not None else None
+    except (TypeError, ValueError):
+        previous_count = None
     if previous_count and count < int(previous_count * MIN_MATCH_RATIO):
         raise RuntimeError(
             f"{country['file']}: count fell from {previous_count} to {count}; refusing to replace output"
@@ -257,8 +271,19 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
 def main(argv: list[str]) -> int:
     force = "--force" in argv
     state = load_state()
-    old_etags = {} if force else state.get("etags", {})
+    # Treat malformed or old state as an empty cache rather than failing mid-run.
+    old_etags = state.get("etags", {})
+    if not isinstance(old_etags, dict):
+        old_etags = {}
+    old_etags = {
+        url: value for url, value in old_etags.items()
+        if isinstance(url, str) and isinstance(value, str) and value
+    }
     previous_matches = state.get("matches", {})
+    if not isinstance(previous_matches, dict):
+        previous_matches = {}
+    if force:
+        old_etags = {}
     outputs_exist = all((REPO_ROOT / country["file"]).is_file() for country in COUNTRIES)
 
     results = fetch_all(SOURCE_URLS, old_etags if outputs_exist else None)
