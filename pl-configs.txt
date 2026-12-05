@@ -1,8 +1,9 @@
 # profile-title: 🇵🇱 Poland | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-05 / 17:50 (UTC)
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&encryption=none&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&host=%2F%3F&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=fa3ea655619a3e78#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
-vless://02ef5d47-f875-4d96-b5b6-fd3022268313@188.225.78.86:443?encryption=none&fp=firefox&pbk=R1Es7L_C_sOeQdP0L3aORd90n_jGNS9D_ZBQbtud20M&security=reality&sid=0123456789abcdef&sni=188.225.78.86&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
-vless://02ef5d47-f875-4d96-b5b6-fd3022268313@188.225.78.86:443?type=tcp&security=reality&fp=firefox&pbk=R1Es7L_C_sOeQdP0L3aORd90n_jGNS9D_ZBQbtud20M&sid=0123456789abcdef&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+# Date/Time: 2026-12-05 / 23:55 (UTC)
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
+vless://29b35931-5e4f-434f-8f5a-615b6bd6f0a6@188.130.231.28:8506?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=hosufa.karzino-connected.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://736748de-cc2a-4ce9-8cf2-2ddd414603a2@188.130.231.28:8506?flow=xtls-rprx-vision&security=tls&sni=hosufa.karzino-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 
-# configurations: 3
+# configurations: 4
