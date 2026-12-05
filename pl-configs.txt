@@ -1,11 +1,8 @@
 # profile-title: 🇵🇱 Poland | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-05 / 11:49 (UTC)
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?flow=xtls-rprx-vision&fp=safari&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+# Date/Time: 2026-12-05 / 17:50 (UTC)
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&encryption=none&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&host=%2F%3F&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=fa3ea655619a3e78#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
 vless://02ef5d47-f875-4d96-b5b6-fd3022268313@188.225.78.86:443?encryption=none&fp=firefox&pbk=R1Es7L_C_sOeQdP0L3aORd90n_jGNS9D_ZBQbtud20M&security=reality&sid=0123456789abcdef&sni=188.225.78.86&type=raw#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
-vless://aaaff0d0-b873-4980-bb83-df369ac3067d@111.88.128.207:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=31.59.209.158&alpn=http%2F1.1&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
-vless://dc7eaa54-61fe-4441-a028-3a788ae00c8e@188.225.78.86:443?type=raw&security=reality&fp=firefox&pbk=R1Es7L_C_sOeQdP0L3aORd90n_jGNS9D_ZBQbtud20M&sid=0123456789abcdef&sni=188.225.78.86#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+vless://02ef5d47-f875-4d96-b5b6-fd3022268313@188.225.78.86:443?type=tcp&security=reality&fp=firefox&pbk=R1Es7L_C_sOeQdP0L3aORd90n_jGNS9D_ZBQbtud20M&sid=0123456789abcdef&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
 
-# configurations: 6
+# configurations: 3
