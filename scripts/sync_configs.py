@@ -54,8 +54,15 @@ COUNTRIES = [
     {
         "file": "pl-configs.txt",
         "title": "# profile-title: 🇵🇱 Poland | Full (Black + White Lists)",
-        "keywords": ("poland", "warsaw", "krakow", "gdansk", "wroclaw", "🇵🇱"),
+        "keywords": (
+            "poland", "polska", "warsaw", "warszawa", "krakow", "kraków",
+            "gdansk", "gdańsk", "wroclaw", "wrocław", "poznan", "poznań",
+            "lodz", "łódź", "katowice", "szczecin", "lublin", "bialystok",
+            "białystok", "rzeszow", "rzeszów", "bydgoszcz", "torun", "toruń",
+            "gdynia", "sopot", "🇵🇱",
+        ),
         "min_matches": 3,
+        "fallback_to_existing": True,
     },
 ]
 
@@ -239,8 +246,16 @@ def _strip_timestamp(text: str) -> list[str]:
     return [line for line in text.splitlines() if not line.startswith("# Date/Time:")]
 
 
+def _existing_configs(content: str) -> list[str]:
+    """Extract unique valid configs from a previously generated country file."""
+    configs = extract_configs(content)
+    prepared = [prepare_config(line) for line in configs]
+    return [line for line, _, is_anycast in prepared if not is_anycast]
+
+
 def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
-                         headers: list[str], previous_count: int | None) -> tuple[str, int]:
+                         headers: list[str], previous_count: int | None,
+                         existing_content: str | None = None) -> tuple[str, int]:
     pattern = COUNTRY_PATTERNS[country["file"]]
     matched_lines = [
         line for line, haystack, is_anycast in prepared
@@ -249,15 +264,34 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
 
     count = len(matched_lines)
     minimum = country["min_matches"]
-    if count < minimum:
-        raise RuntimeError(
-            f"{country['file']}: only {count} matches (minimum: {minimum}); refusing to replace output"
-        )
     try:
         previous_count = int(previous_count) if previous_count is not None else None
     except (TypeError, ValueError):
         previous_count = None
-    if previous_count and count < int(previous_count * MIN_MATCH_RATIO):
+
+    too_few = count < minimum
+    dropped_too_much = bool(
+        previous_count and count < int(previous_count * MIN_MATCH_RATIO)
+    )
+
+    # Poland's upstream naming is inconsistent. If detection temporarily fails,
+    # retain the last known-good list instead of breaking the whole run or
+    # replacing a working subscription with an incomplete one.
+    if (too_few or dropped_too_much) and country.get("fallback_to_existing") and existing_content:
+        old_configs = _existing_configs(existing_content)
+        if len(old_configs) >= minimum:
+            reason = "below minimum" if too_few else "large count drop"
+            print(
+                f"::warning::{country['file']}: detected {count} upstream matches "
+                f"({reason}); preserving {len(old_configs)} existing configurations."
+            )
+            return existing_content, len(old_configs)
+
+    if too_few:
+        raise RuntimeError(
+            f"{country['file']}: only {count} matches (minimum: {minimum}); refusing to replace output"
+        )
+    if dropped_too_much:
         raise RuntimeError(
             f"{country['file']}: count fell from {previous_count} to {count}; refusing to replace output"
         )
@@ -265,7 +299,7 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
     output = [country["title"] if h.startswith("# profile-title:") else h for h in headers]
     output.extend(matched_lines)
     output.extend(("", f"# configurations: {count}"))
-    return "\n".join(output) + "\n", count
+    return "\\n".join(output) + "\\n", count
 
 
 def main(argv: list[str]) -> int:
@@ -322,14 +356,13 @@ def main(argv: list[str]) -> int:
     outputs = {}
     new_matches = {}
     for country in COUNTRIES:
-        content, count = build_country_output(
-            country, prepared, headers, previous_matches.get(country["file"])
-        )
         target = REPO_ROOT / country["file"]
-        if target.is_file():
-            existing = target.read_text(encoding="utf-8")
-            if _strip_timestamp(existing) == _strip_timestamp(content):
-                content = existing
+        existing = target.read_text(encoding="utf-8") if target.is_file() else None
+        content, count = build_country_output(
+            country, prepared, headers, previous_matches.get(country["file"]), existing
+        )
+        if existing is not None and _strip_timestamp(existing) == _strip_timestamp(content):
+            content = existing
         outputs[country["file"]] = content
         new_matches[country["file"]] = count
 
