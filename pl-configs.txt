@@ -1,9 +1,12 @@
 # profile-title: 🇵🇱 Poland | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-05 / 23:55 (UTC)
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&headerType=none&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
-vless://29b35931-5e4f-434f-8f5a-615b6bd6f0a6@188.130.231.28:8506?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=hosufa.karzino-connected.com#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-vless://736748de-cc2a-4ce9-8cf2-2ddd414603a2@188.130.231.28:8506?flow=xtls-rprx-vision&security=tls&sni=hosufa.karzino-connected.com&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+# Date/Time: 2026-12-06 / 06:42 (UTC)
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@153.92.126.221:443?encryption=none&security=tls&sni=51.baklajann.ru&fp=chrome&type=xhttp&path=/&host=51.baklajann.ru&mode=auto#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@162.248.166.71:443?encryption=none&security=tls&sni=51.baklajann.ru&fp=chrome&type=xhttp&path=/&host=51.baklajann.ru&mode=auto#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?flow=xtls-rprx-vision&fp=safari&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%5BBL%5D
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&encryption=none&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&host=%2F%3F&headerType=none&fp=safari&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=fa3ea655619a3e78#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Gdansk%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://3f726ef3-1385-4715-9ca8-f3513c687240@4f008dg.pl9.nodegate.club:443?encryption=none&fp=edge&pbk=k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo&security=reality&serviceName=c93d46252fef&sid=5a315c38f545398e&sni=4f008dg.pl9.nodegate.club&type=grpc#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28Mokot%C3%B3w%29%20%7C%20%5BBL%5D
+vless://e2ea4e27-3497-4174-a085-734d6473f2f2@91.92.49.233:443?encryption=none&security=reality&sni=waw.projectcube.tech&pbk=ClG6fvriBTK8donGsTlKusJ0dwRCgVDDTAGzAtZzJDY&sid=0194fcff4c551692&fp=firefox&type=tcp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28Praga-P%C3%B3%C5%82noc%29%20%7C%20%5BBL%5D
+vless://7df34350-ff59-41a2-a5b4-cb6d335f7c0d@152.53.19.95:443?encryption=none&security=tls&sni=mama542.baklajann.ru&fp=chrome&type=xhttp&path=/&host=mama542.baklajann.ru&mode=auto#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Wroclaw%20%28Krzyki%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 
-# configurations: 4
+# configurations: 7
