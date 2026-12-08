@@ -73,7 +73,6 @@ MAX_WORKERS = min(8, len(SOURCE_URLS))
 NON_ALNUM = re.compile(r"[^a-z0-9]+")
 HTML_TAG_SPLIT = re.compile(r"</?(?:br|code|pre)\b[^>]*>", re.IGNORECASE)
 VALID_SCHEMES = ("vless://", "vmess://", "trojan://", "ss://", "hysteria2://", "hy2://", "tuic://")
-MIN_MATCH_RATIO = 0.5
 
 COUNTRY_PATTERNS = {
     c["file"]: re.compile(
@@ -254,8 +253,7 @@ def _existing_configs(content: str) -> list[str]:
 
 
 def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
-                         headers: list[str], previous_count: int | None,
-                         existing_content: str | None = None) -> tuple[str, int]:
+                         headers: list[str], existing_content: str | None = None) -> tuple[str, int]:
     pattern = COUNTRY_PATTERNS[country["file"]]
     matched_lines = [
         line for line, haystack, is_anycast in prepared
@@ -264,26 +262,17 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
 
     count = len(matched_lines)
     minimum = country["min_matches"]
-    try:
-        previous_count = int(previous_count) if previous_count is not None else None
-    except (TypeError, ValueError):
-        previous_count = None
-
     too_few = count < minimum
-    dropped_too_much = bool(
-        previous_count and count < int(previous_count * MIN_MATCH_RATIO)
-    )
 
     # Poland's upstream naming is inconsistent. If detection temporarily fails,
     # retain the last known-good list instead of breaking the whole run or
     # replacing a working subscription with an incomplete one.
-    if (too_few or dropped_too_much) and country.get("fallback_to_existing") and existing_content:
+    if too_few and country.get("fallback_to_existing") and existing_content:
         old_configs = _existing_configs(existing_content)
         if len(old_configs) >= minimum:
-            reason = "below minimum" if too_few else "large count drop"
             print(
                 f"::warning::{country['file']}: detected {count} upstream matches "
-                f"({reason}); preserving {len(old_configs)} existing configurations."
+                f"(below minimum); preserving {len(old_configs)} existing configurations."
             )
             return existing_content, len(old_configs)
 
@@ -291,16 +280,11 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
         raise RuntimeError(
             f"{country['file']}: only {count} matches (minimum: {minimum}); refusing to replace output"
         )
-    if dropped_too_much:
-        raise RuntimeError(
-            f"{country['file']}: count fell from {previous_count} to {count}; refusing to replace output"
-        )
 
     output = [country["title"] if h.startswith("# profile-title:") else h for h in headers]
     output.extend(matched_lines)
     output.extend(("", f"# configurations: {count}"))
-    return "\\n".join(output) + "\\n", count
-
+    return "\n".join(output) + "\n", count
 
 def main(argv: list[str]) -> int:
     force = "--force" in argv
@@ -353,18 +337,9 @@ def main(argv: list[str]) -> int:
     ]
     prepared = [prepare_config(config) for config in unique_configs]
 
-    outputs = {}
-    new_matches = {}
-    for country in COUNTRIES:
-        target = REPO_ROOT / country["file"]
-        existing = target.read_text(encoding="utf-8") if target.is_file() else None
         content, count = build_country_output(
-            country, prepared, headers, previous_matches.get(country["file"]), existing
+            country, prepared, headers, existing
         )
-        if existing is not None and _strip_timestamp(existing) == _strip_timestamp(content):
-            content = existing
-        outputs[country["file"]] = content
-        new_matches[country["file"]] = count
 
     state_content = json.dumps({
         "updated_at": timestamp,
