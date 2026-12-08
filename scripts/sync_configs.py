@@ -23,10 +23,10 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 STATE_FILE = REPO_ROOT / "sync-state.json"
 
 SOURCE_URLS = [
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt",
+    "https://githubusercontent.com",
+    "https://githubusercontent.com",
+    "https://githubusercontent.com",
+    "https://githubusercontent.com",
 ]
 
 COUNTRIES = [
@@ -39,16 +39,20 @@ COUNTRIES = [
     {
         "file": "de-configs.txt",
         "title": "# profile-title: 🇩🇪 Germany | Full (Black + White Lists)",
-        "keywords": ("germany", "frankfurt", "berlin", "munich", "nuremberg", "falkenstein",
-                     "düsseldorf", "dusseldorf", "karlsruhe", "potsdam", "passau", "🇩🇪"),
+        "keywords": (
+            "germany", "frankfurt", "berlin", "munich", "nuremberg", "falkenstein",
+            "düsseldorf", "dusseldorf", "karlsruhe", "potsdam", "passau", "🇩🇪",
+        ),
         "min_matches": 25,
     },
     {
         "file": "us-configs.txt",
         "title": "# profile-title: 🇺🇸 United States | Full (Black + White Lists)",
-        "keywords": ("united states", "ashburn", "newark", "chicago", "st louis", "new york",
-                     "los angeles", "dallas", "miami", "seattle", "san jose", "atlanta",
-                     "phoenix", "orem", "columbus", "secaucus", "🇺🇸"),
+        "keywords": (
+            "united states", "ashburn", "newark", "chicago", "st louis", "new york",
+            "los angeles", "dallas", "miami", "seattle", "san jose", "atlanta",
+            "phoenix", "orem", "columbus", "secaucus", "🇺🇸",
+        ),
         "min_matches": 25,
     },
     {
@@ -121,13 +125,12 @@ def fetch_source(url: str, etag: str | None) -> dict:
                 continue
             if exc.code not in (408, 425, 429, 500, 502, 503, 504) or attempt == RETRIES - 1:
                 return {"url": url, "error": f"HTTP {exc.code}"}
-            retry_after = exc.headers.get("Retry-After")
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
             delay = 2 ** attempt
             if retry_after:
                 try:
                     delay = max(1, int(retry_after))
                 except ValueError:
-                    # Retry-After may also be an HTTP date, not just seconds.
                     try:
                         retry_at = parsedate_to_datetime(retry_after)
                         if retry_at.tzinfo is None:
@@ -212,7 +215,8 @@ def searchable_fields(line: str) -> str:
             decoded = _decode_base64(authority)
             if decoded and "@" in decoded:
                 authority = decoded
-        parsed = _safe_urlsplit("//" + authority)
+        host_part = authority.rsplit("@", 1)[-1]
+        parsed = _safe_urlsplit("//" + host_part)
         if parsed:
             if parsed.hostname:
                 parts.append(parsed.hostname)
@@ -247,13 +251,24 @@ def _strip_timestamp(text: str) -> list[str]:
 
 def _existing_configs(content: str) -> list[str]:
     """Extract unique valid configs from a previously generated country file."""
-    configs = extract_configs(content)
-    prepared = [prepare_config(line) for line in configs]
-    return [line for line, _, is_anycast in prepared if not is_anycast]
+    seen: set[str] = set()
+    unique: list[str] = []
+    for line in extract_configs(content):
+        if line in seen:
+            continue
+        seen.add(line)
+        _, _, is_anycast = prepare_config(line)
+        if not is_anycast:
+            unique.append(line)
+    return unique
 
 
-def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
-                         headers: list[str], existing_content: str | None = None) -> tuple[str, int]:
+def build_country_output(
+    country: dict,
+    prepared: list[tuple[str, str, bool]],
+    headers: list[str],
+    existing_content: str | None = None,
+) -> tuple[str, int]:
     pattern = COUNTRY_PATTERNS[country["file"]]
     matched_lines = [
         line for line, haystack, is_anycast in prepared
@@ -264,9 +279,6 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
     minimum = country["min_matches"]
     too_few = count < minimum
 
-    # Poland's upstream naming is inconsistent. If detection temporarily fails,
-    # retain the last known-good list instead of breaking the whole run or
-    # replacing a working subscription with an incomplete one.
     if too_few and country.get("fallback_to_existing") and existing_content:
         old_configs = _existing_configs(existing_content)
         if len(old_configs) >= minimum:
@@ -286,10 +298,10 @@ def build_country_output(country: dict, prepared: list[tuple[str, str, bool]],
     output.extend(("", f"# configurations: {count}"))
     return "\n".join(output) + "\n", count
 
+
 def main(argv: list[str]) -> int:
     force = "--force" in argv
     state = load_state()
-    # Treat malformed or old state as an empty cache rather than failing mid-run.
     old_etags = state.get("etags", {})
     if not isinstance(old_etags, dict):
         old_etags = {}
@@ -297,24 +309,11 @@ def main(argv: list[str]) -> int:
         url: value for url, value in old_etags.items()
         if isinstance(url, str) and isinstance(value, str) and value
     }
-    previous_matches = state.get("matches", {})
-    if not isinstance(previous_matches, dict):
-        previous_matches = {}
     if force:
         old_etags = {}
     outputs_exist = all((REPO_ROOT / country["file"]).is_file() for country in COUNTRIES)
 
-    results = fetch_all(SOURCE_URLS, old_etags if outputs_exist else None)
-    if outputs_exist and all(result.get("unchanged") for result in results):
-        print("All upstream sources unchanged (HTTP 304).")
-        return 0
-
-    unchanged_urls = [r["url"] for r in results if r.get("unchanged")]
-    if unchanged_urls:
-        refetched = {r["url"]: r for r in fetch_all(unchanged_urls)}
-        results = [refetched[r["url"]] if r.get("unchanged") else r for r in results]
-
-    unique_configs = []
+    results = fetch_all(SOURCE_URLS, old_etags if outputs_exist else None)    unique_configs = []
     seen = set()
     new_etags = {}
     new_hashes = {}
@@ -351,7 +350,6 @@ def main(argv: list[str]) -> int:
         new_matches[country["file"]] = count
 
     state_content = json.dumps({
-
         "updated_at": timestamp,
         "etags": {k: v for k, v in new_etags.items() if v},
         "sha256": {k: v for k, v in new_hashes.items() if v},
@@ -380,8 +378,10 @@ def main(argv: list[str]) -> int:
 
     for filename, count in new_matches.items():
         print(f"Wrote {filename}: {count} configs")
-    print(f"Processed {len(unique_configs)} unique configurations; excluded "
-          f"{sum(1 for _, _, anycast in prepared if anycast)} Anycast entries.")
+    print(
+        f"Processed {len(unique_configs)} unique configurations; excluded "
+        f"{sum(1 for _, _, anycast in prepared if anycast)} Anycast entries."
+    )
     return 0
 
 
@@ -391,3 +391,13 @@ if __name__ == "__main__":
     except Exception as exc:
         print(f"::error::{exc}", file=sys.stderr)
         raise SystemExit(1)
+
+    if outputs_exist and all(result.get("unchanged") for result in results):
+        print("All upstream sources unchanged (HTTP 304).")
+        return 0
+
+    unchanged_urls = [r["url"] for r in results if r.get("unchanged")]
+    if unchanged_urls:
+        refetched = {r["url"]: r for r in fetch_all(unchanged_urls)}
+        results = [refetched[r["url"]] if r.get("unchanged") else r for r in results]
+
