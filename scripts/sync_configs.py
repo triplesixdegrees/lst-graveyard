@@ -337,11 +337,21 @@ def main(argv: list[str]) -> int:
     ]
     prepared = [prepare_config(config) for config in unique_configs]
 
+    outputs = {}
+    new_matches = {}
+    for country in COUNTRIES:
+        target = REPO_ROOT / country["file"]
+        existing = target.read_text(encoding="utf-8") if target.is_file() else None
         content, count = build_country_output(
             country, prepared, headers, existing
         )
+        if existing is not None and _strip_timestamp(existing) == _strip_timestamp(content):
+            content = existing
+        outputs[country["file"]] = content
+        new_matches[country["file"]] = count
 
     state_content = json.dumps({
+
         "updated_at": timestamp,
         "etags": {k: v for k, v in new_etags.items() if v},
         "sha256": {k: v for k, v in new_hashes.items() if v},
