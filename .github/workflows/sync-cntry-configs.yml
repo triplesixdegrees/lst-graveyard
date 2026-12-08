@@ -1,4 +1,4 @@
-name: Sync Combined Country VPN Configs (NL, DE, US, PL)
+name: filter by name variables inside txt and wrap them up into diffrent filtered txt files
 
 on:
   schedule:
