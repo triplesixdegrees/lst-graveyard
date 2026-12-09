@@ -1,6 +1,6 @@
 # profile-title: 🇩🇪 Germany | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-09 / 04:10 (UTC)
+# Date/Time: 2026-12-09 / 05:24 (UTC)
 vless://679ffa40-510c-4800-b5fc-1141afa08a25@de.tlsov.pro:443?security=reality&encryption=none&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&headerType=none&fp=qq&type=tcp&flow=xtls-rprx-vision&sni=teamviewer.com&sid=1000#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Bad%20Soden%20am%20Taunus%20%28Neuenhain%29%20%7C%20%5BBL%5D
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@172.64.150.13:2083?encryption=none&host=site.check-looks.space&path=%2F&security=tls&sni=site.check-looks.space&type=ws&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
@@ -35,7 +35,8 @@ vmess://eyJhZGQiOiJhdmdvYmVhdC5vcmciLCJhaWQiOiIwIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIs
 vmess://eyJhZGQiOiJhdmdvYmVhdC5vcmciLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImF2Z29iZWF0Lm9yZyIsImlkIjoiZWU3MTYyMzgtMDgwOC00ZGI1LWE2YmUtMTQ1ZGFiNDc1MTE0IiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xpbmt2d3MiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiLwn4ep8J+HqiBHZXJtYW55LCBGcmFua2Z1cnQgYW0gTWFpbiB8IFtCTF0iLCJzY3kiOiJhdXRvIiwic25pIjoiYXZnb2JlYXQub3JnIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=
 vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=qq#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@178.170.177.213:443?encryption=none&security=tls&sni=mama120.baklajann.ru&type=xhttp&path=%2F&host=mama120.baklajann.ru&mode=auto&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
 
-# configurations: 36
+# configurations: 37
