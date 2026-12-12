@@ -20,17 +20,18 @@
     },
     {
       "id": "triplesixdegrees:apex_servers",
-      "kind": "cidrs",
+      "kind": "subnets",
       "name_ru": "Apex Legends (Game Servers IP)",
       "file": "apex_servers.lst",
       "format": "list",
-      "url": "https://raw.githubusercontent.com/triplesixdegrees/lst-graveyard/main/lists/apex_servers.lst",
+      "url": "https://raw.githubusercontent.com/triplesixdegrees/lst-graveyard/main/lists/apex_servers.lstm",
       "tag": "latest",
       "source": "triplesixdegrees/lst-graveyard",
       "source_name": "triplesixdegrees/lst-graveyard",
       "default_on": true
     },
 
+    
     {
       "id": "triplesixdegrees:openai",
       "kind": "domains",
