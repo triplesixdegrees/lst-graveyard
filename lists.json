@@ -24,7 +24,7 @@
       "name_ru": "Apex Legends (Game Servers IP)",
       "file": "apex_servers.lst",
       "format": "list",
-      "url": "https://raw.githubusercontent.com/triplesixdegrees/lst-graveyard/main/lists/apex_servers.lstm",
+      "url": "https://raw.githubusercontent.com/triplesixdegrees/lst-graveyard/main/lists/apex_servers.lst",
       "tag": "latest",
       "source": "triplesixdegrees/lst-graveyard",
       "source_name": "triplesixdegrees/lst-graveyard",
