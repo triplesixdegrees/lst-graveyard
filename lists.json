@@ -1,9 +1,36 @@
 {
-  "version": "2026-11-27_22-07",
-  "generated_at": "2026-11-27T22:07:00Z",
+  "version": "2026-12-12_21-30",
+  "generated_at": "2026-12-12T21:30:00Z",
   "base_url": "https://raw.githubusercontent.com/triplesixdegrees/lst-graveyard/main",
   "categories": [],
   "domain_lists": [
+
+
+      {
+      "id": "triplesixdegrees:ea",
+      "kind": "domains",
+      "name_ru": "EA / Apex Legends (Domains)",
+      "file": "metacubex/domains/ea.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/ea.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:apex_servers",
+      "kind": "cidrs",
+      "name_ru": "Apex Legends (Game Servers IP)",
+      "file": "apex_servers.lst",
+      "format": "list",
+      "url": "https://raw.githubusercontent.com/triplesixdegrees/lst-graveyard/main/lists/apex_servers.lst",
+      "tag": "latest",
+      "source": "triplesixdegrees/lst-graveyard",
+      "source_name": "triplesixdegrees/lst-graveyard",
+      "default_on": true
+    },
+
     {
       "id": "triplesixdegrees:openai",
       "kind": "domains",
