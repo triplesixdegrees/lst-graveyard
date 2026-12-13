@@ -1,8 +1,11 @@
 # profile-title: 🇵🇱 Poland | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-13 / 02:38 (UTC)
-vless://e37c7460-0d52-4c47-bc4e-930aa4d933b4@189.74.116.19:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
-vless://e37c7460-0d52-4c47-bc4e-930aa4d933b4@189.74.116.19:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
-vless://e37c7460-0d52-4c47-bc4e-930aa4d933b4@189.74.116.19:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+# Date/Time: 2026-12-13 / 17:13 (UTC)
+vless://43cc896f-b530-48f9-9232-349b5b3d5e5f@189.74.116.20:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://43cc896f-b530-48f9-9232-349b5b3d5e5f@189.74.116.20:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://43cc896f-b530-48f9-9232-349b5b3d5e5f@189.74.116.20:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://584b5a93-c9fb-4e2d-b9eb-1e02cee19b8f@189.74.116.20:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://584b5a93-c9fb-4e2d-b9eb-1e02cee19b8f@189.74.116.20:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://584b5a93-c9fb-4e2d-b9eb-1e02cee19b8f@189.74.116.20:443?flow=xtls-rprx-vision&security=reality&sni=api.vistulamap.cc&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
 
-# configurations: 3
+# configurations: 6
