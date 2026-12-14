@@ -5,8 +5,19 @@
   "categories": [],
   "domain_lists": [
 
-
-      {
+    {
+      "id": "triplesixdegrees:steam",
+      "kind": "domains",
+      "name_ru": "Steam",
+      "file": "metacubex/domains/steam.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/steam.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
       "id": "triplesixdegrees:ea",
       "kind": "domains",
       "name_ru": "EA / Apex Legends (Domains)",
@@ -30,8 +41,6 @@
       "source_name": "triplesixdegrees/lst-graveyard",
       "default_on": true
     },
-
-    
     {
       "id": "triplesixdegrees:openai",
       "kind": "domains",
