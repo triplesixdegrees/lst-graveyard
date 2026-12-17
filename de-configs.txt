@@ -1,6 +1,6 @@
 # profile-title: 🇩🇪 Germany | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-17 / 16:21 (UTC)
+# Date/Time: 2026-12-17 / 20:59 (UTC)
 vless://12e0f0d4-2736-417f-80c2-e739b1ada5c3@debrd.hiddenmedia.pw:8443?encryption=none&type=xhttp&security=tls&sni=debrd.hiddenmedia.pw&fp=firefox&alpn=h2%2Chttp/1.1&path=/media/connect&host=debrd.hiddenmedia.pw&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@37.143.131.86:2376?type=tcp&security=reality&sni=a0.awsstatic.com&fp=chrome&pbk=ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs&sid=8d71dabb94f88b30&flow=xtls-rprx-vision#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@33446.cdn.digitaldashcloud.com:2376?type=tcp&security=reality&sni=a0.awsstatic.com&flow=xtls-rprx-vision&pbk=ZozQd5Nlt_cF-xYZgUmGeYR4c-NpwK4eWTjh8lNpVWs&sid=8d71dabb94f88b30#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20D%C3%BCsseldorf%20%28Stadtbezirk%20IX%29%20%7C%20%5BBL%5D
@@ -217,12 +217,10 @@ vmess://eyJhZGQiOiIxOTMuMTA4LjExOS44NyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJo
 vmess://eyJhZGQiOiIxOTMuMTA4LjExOS44NyIsImFpZCI6IjAiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IvCfh6nwn4eqIEdlcm1hbnksIFBhc3NhdSB8IFtCTF0iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJzY3kiOiJhdXRvIiwiYWxwbiI6IiIsImZwIjoiIn0=
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:8773?security=tls&sni=t21.emnode.top&type=tcp&fp=firefox&allowInsecure=0#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-vless://7d1f6c9e-236d-487d-861f-d0cbbad102b8@189.74.106.57:443?flow=xtls-rprx-vision&security=reality&sni=api.kieselgarten.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
-vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?&security=reality&flow=xtls-rprx-vision&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913&fp=firefox&sni=www.logitech.com&type=tcp&headerType=none&host=www.logitech.com&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?flow=xtls-rprx-vision&security=reality&sni=www.logitech.com&fp=chrome&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&sid=f78bf48629ccc913#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-vless://75c597e2-f34e-41b0-acf9-5b6bc05f7ec7@45.8.146.172:443?security=reality&encryption=none&pbk=RPpZBgbYec03gpZKXBxGFfUnyufczcEsMwi_OFXCiDg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.logitech.com&sid=f78bf48629ccc913#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?alpn=http%2F1.1&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?alpn=http%2F1.1&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?alpn=http%2F1.1&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?alpn=http%2F1.1&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?alpn=http%2F1.1&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-de&security=tls&sni=notes128.gazette.help&type=ws&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D%20VK
 
-# configurations: 223
+# configurations: 221
