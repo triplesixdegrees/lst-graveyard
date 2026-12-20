@@ -1,10 +1,9 @@
 {
   "version": "2026-12-12_21-56",
-  "generated_at": "2026-12-12T21:56:00Z",
+  "generated_at": "2026-12-20T22:07:34Z",
   "base_url": "https://raw.githubusercontent.com/triplesixdegrees/lst-graveyard/main",
   "categories": [],
   "domain_lists": [
-
     {
       "id": "triplesixdegrees:steam",
       "kind": "domains",
@@ -64,8 +63,8 @@
       "source": "MetaCubeX/meta-rules-dat",
       "source_name": "MetaCubeX/meta-rules-dat",
       "default_on": true
-     },
-     {
+    },
+    {
       "id": "triplesixdegrees:twitch",
       "kind": "domains",
       "name_ru": "Twitch",
@@ -108,6 +107,138 @@
       "file": "metacubex/domains/apple.srs.lst",
       "format": "srs",
       "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/apple.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:claude",
+      "kind": "domains",
+      "name_ru": "Claude",
+      "file": "metacubex/domains/claude.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/anthropic.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:gemini",
+      "kind": "domains",
+      "name_ru": "Gemini",
+      "file": "metacubex/domains/gemini.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/google-gemini.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:google_ai_studio",
+      "kind": "domains",
+      "name_ru": "Google AI Studio",
+      "file": "metacubex/domains/google_ai_studio.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/google-ai-studio.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:grok",
+      "kind": "domains",
+      "name_ru": "Grok",
+      "file": "metacubex/domains/grok.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/x.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:copilot",
+      "kind": "domains",
+      "name_ru": "Copilot",
+      "file": "metacubex/domains/copilot.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/github-copilot.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:deepl",
+      "kind": "domains",
+      "name_ru": "DeepL",
+      "file": "metacubex/domains/deepl.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/deepl.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:elevenlabs",
+      "kind": "domains",
+      "name_ru": "ElevenLabs",
+      "file": "metacubex/domains/elevenlabs.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/elevenlabs.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:windsurf",
+      "kind": "domains",
+      "name_ru": "Windsurf",
+      "file": "metacubex/domains/windsurf.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/windsurf.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:trae",
+      "kind": "domains",
+      "name_ru": "Trae.ai",
+      "file": "metacubex/domains/trae.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/trae.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:manus",
+      "kind": "domains",
+      "name_ru": "Manus",
+      "file": "metacubex/domains/manus.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/manus.srs",
+      "tag": "latest",
+      "source": "MetaCubeX/meta-rules-dat",
+      "source_name": "MetaCubeX/meta-rules-dat",
+      "default_on": true
+    },
+    {
+      "id": "triplesixdegrees:notion",
+      "kind": "domains",
+      "name_ru": "Notion",
+      "file": "metacubex/domains/notion.srs.lst",
+      "format": "srs",
+      "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/sing/geo/geosite/notion.srs",
       "tag": "latest",
       "source": "MetaCubeX/meta-rules-dat",
       "source_name": "MetaCubeX/meta-rules-dat",
