@@ -1,6 +1,6 @@
 # profile-title: 🇩🇪 Germany | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-19 / 21:56 (UTC)
+# Date/Time: 2026-12-20 / 00:36 (UTC)
 vless://33bcb03d-43fb-4c43-bf7a-de7a04abe5a3@179.236.129.29:2096?encryption=none&security=reality&sni=tisbgmm6.qrtagger.com&pbk=Qf6ZltSLCPLz8MzvkRro24-M7i_Vpd7GmBnamWivBnc&sid=fbc5b3539bdc5469&fp=firefox&type=xhttp&path=/icq2w7c3z4hr&host=179.236.129.29&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://640943ce-18c9-4136-bc26-edd525292e1a@relieved-alexia-voice-google-7eb68f94.koyeb.app:443?security=tls&encryption=none&type=ws&path=%2Fvless&host=relieved-alexia-voice-google-7eb68f94.koyeb.app&allowInsecure=0&insecure=0&sni=relieved-alexia-voice-google-7eb68f94.koyeb.app#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://640943ce-18c9-4136-bc26-edd525292e1a@relieved-alexia-voice-google-7eb68f94.koyeb.app:443?type=ws&security=tls&path=/vless#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
@@ -48,5 +48,9 @@ vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?host=site.check
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?security=tls&sni=site.check-looks.space&type=ws&host=site.check-looks.space&path=%2F&fp=edge#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Falkenstein%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://f49f19c4-2c6c-42c7-8e28-89110daf3198@179.69.116.216:2083?security=none&fp=&type=grpc&serviceName=service-b8141146c0a9&packetEncoding=xudp&encryption=none#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
 vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@104.16.231.132:443?&security=tls&fp=chrome&packet-encoding=xudp&sni=lay-prairie-corporation-lines.trycloudflare.com&type=ws&headerType=none&host=lay-prairie-corporation-lines.trycloudflare.com&path=%2FAXiiovrXQp#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Nuremberg%20%28West%29%20%7C%20%5BBL%5D
+vless://56c8d94a-fdab-4082-8df7-5a9d069725a4@217.16.29.234:443?flow=xtls-rprx-vision&security=reality&sni=wl.vk.selfsteal.com&pbk=fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs&sid=4423d84ee63c2f19&fp=android#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://56c8d94a-fdab-4082-8df7-5a9d069725a4@217.16.29.234:443?flow=xtls-rprx-vision&security=reality&sni=wl.vk.selfsteal.com&pbk=fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs&sid=4423d84ee63c2f19&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://56c8d94a-fdab-4082-8df7-5a9d069725a4@217.16.29.234:443?flow=xtls-rprx-vision&security=reality&sni=wl.vk.selfsteal.com&pbk=fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs&sid=4423d84ee63c2f19&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
+vless://56c8d94a-fdab-4082-8df7-5a9d069725a4@217.16.29.234:443?flow=xtls-rprx-vision&security=reality&sni=wl.vk.selfsteal.com&pbk=fBh5ODmhid6w6uItOd6STv762Aj_GVNzT17x8cqjACs&sid=4423d84ee63c2f19&fp=safari#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B%2ACIDR%5D%20VK
 
-# configurations: 47
+# configurations: 51

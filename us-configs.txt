@@ -1,6 +1,6 @@
 # profile-title: 🇺🇸 United States | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-19 / 21:56 (UTC)
+# Date/Time: 2026-12-20 / 00:36 (UTC)
 vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&host=cf.meiqiu816.top&path=%2Fcfws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?fp=chrome&path=%2Fcfws&security=tls&sni=cf.meiqiu816.top&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?host=cf.meiqiu816.top&path=%2Fcfws&security=tls&sni=cf.meiqiu816.top&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
@@ -509,5 +509,9 @@ vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgV2FzaGluZ3RvbiBELkMu
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgV2FzaGluZ3RvbiBELkMuIHwgW0JMXSIsImFkZCI6IjE3OC44My4yMDkuOTYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInBhdGgiOiIiLCJhbHBuIjoiIiwiZnAiOiIifQ==
 vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgV2FzaGluZ3RvbiBELkMuIHwgW0JMXSIsImFkZCI6IjE3OC44My4yMDkuOTYiLCJwb3J0IjoiMTEzNzEiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImFpZCI6IjAiLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJob3N0IjoiIiwicGF0aCI6IiIsInRscyI6InRscyIsInNuaSI6InhtZmhscHkuY29tIiwiZnAiOiJmaXJlZm94IiwiYWxwbiI6IiJ9
 vmess://eyJhZGQiOiIxNzguODMuMjA5Ljc4IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjExMzcxIiwicHMiOiLwn4e68J+HuCBVbml0ZWQgU3RhdGVzLCBXYXNoaW5ndG9uIEQuQy4gfCBbQkxdIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
+vless://fe256a15-9af9-4b00-85dc-d1523288d3da@95.174.93.249:6443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=95.174.93.249&pbk=cUr8gHOhrZ0OsqH3HNVXOEiDytxhlBDVviX5huoPyBs&sid=4e800c6957841ca8&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://fe256a15-9af9-4b00-85dc-d1523288d3da@95.174.93.249:6443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=95.174.93.249&pbk=cUr8gHOhrZ0OsqH3HNVXOEiDytxhlBDVviX5huoPyBs&sid=4e800c6957841ca8&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://fe256a15-9af9-4b00-85dc-d1523288d3da@95.174.93.249:6443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=95.174.93.249&pbk=cUr8gHOhrZ0OsqH3HNVXOEiDytxhlBDVviX5huoPyBs&sid=4e800c6957841ca8&fp=edge#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
+vless://fe256a15-9af9-4b00-85dc-d1523288d3da@95.174.93.249:6443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=95.174.93.249&pbk=cUr8gHOhrZ0OsqH3HNVXOEiDytxhlBDVviX5huoPyBs&sid=4e800c6957841ca8&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
 
-# configurations: 508
+# configurations: 512
