@@ -1,6 +1,8 @@
 # profile-title: 🇵🇱 Poland | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-20 / 11:50 (UTC)
+# Date/Time: 2026-12-21 / 00:16 (UTC)
+vless://7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30@5.78.24.123:443?flow=xtls-rprx-vision&security=tls&sni=a7hyvz.qevdul.ir&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30@5.78.29.91:443?flow=xtls-rprx-vision&security=tls&sni=a7hyvz.qevdul.ir&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 vless://55bd4521-3f45-4749-9855-6f37d0140984@19636dx.pl6.hopnode.icu:443?encryption=none&mode=auto&path=%2Fb8781628721c&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&security=reality&sid=466cbc3ae8aac71c&sni=19636dx.pl6.hopnode.icu&type=xhttp#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://55bd4521-3f45-4749-9855-6f37d0140984@19636dx.pl6.hopnode.icu:443?type=xhttp&security=reality&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&sni=19636dx.pl6.hopnode.icu&path=%2Fb8781628721c&mode=auto&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://55bd4521-3f45-4749-9855-6f37d0140984@c739cet.pl6.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&sni=c739cet.pl6.hopnode.icu&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
@@ -11,5 +13,10 @@ vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encry
 vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&fp=firefox&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c&mode=auto#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&fp=ios&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c&mode=auto#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?type=xhttp&security=reality&path=/b8781628721c&sni=19636dx.pl15.hollins.pics&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
+vless://a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098@189.74.116.78:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098@189.74.116.78:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098@189.74.116.78:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098@189.74.116.78:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
+vless://a8d9ce03-e8c8-41ce-a7f6-e3dfb4b54098@189.74.116.78:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
 
-# configurations: 10
+# configurations: 17
