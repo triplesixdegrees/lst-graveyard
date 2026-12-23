@@ -1,6 +1,6 @@
 # profile-title: 🇵🇱 Poland | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2026-12-23 / 16:24 (UTC)
+# Date/Time: 2026-12-23 / 21:51 (UTC)
 vless://2fd63417-41cd-49a4-837f-19b897ac218f@1907f0t.pl14.hopnode.icu:443?type=tcp&security=reality&sni=1907f0t.pl14.hopnode.icu&pbk=N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc&sid=a617e095283c19d1&spx=%2F&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://2fd63417-41cd-49a4-837f-19b897ac218f@1907f0t.pl14.hopnode.icu:443?type=tcp&security=reality&sni=1907f0t.pl14.hopnode.icu&pbk=N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc&sid=a617e095283c19d1&spx=/&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://2fd63417-41cd-49a4-837f-19b897ac218f@5f3c83g.pl14.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=ZUG7UYVNvrsxI4szeAUKOiMUoRuzijXnH5nJ_21QmmI&sid=b1f3c52ec06c575a&sni=5f3c83g.pl14.hopnode.icu&mode=gun&serviceName=a3f57891e6a5&spx=%2F#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
@@ -19,10 +19,5 @@ vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encry
 vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?type=xhttp&security=reality&path=/b8781628721c&sni=19636dx.pl15.hollins.pics&fp=ios&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://d6b80449-6d23-40cf-9308-77613f9c765a@c739cet.pl15.hollins.pics:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=c739cet.pl15.hollins.pics&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
 vless://d6b80449-6d23-40cf-9308-77613f9c765a@dc56f0g.pl15.hollins.pics:443?encryption=none&type=grpc&security=reality&sni=dc56f0g.pl15.hollins.pics&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&fp=chrome&serviceName=f285e2f0f29d#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D
-vless://6445a5c4-5d09-4da1-9020-5bec0118e09e@189.74.116.83:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=android#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
-vless://6445a5c4-5d09-4da1-9020-5bec0118e09e@189.74.116.83:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
-vless://6445a5c4-5d09-4da1-9020-5bec0118e09e@189.74.116.83:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
-vless://6445a5c4-5d09-4da1-9020-5bec0118e09e@189.74.116.83:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
-vless://6445a5c4-5d09-4da1-9020-5bec0118e09e@189.74.116.83:443?flow=xtls-rprx-vision&security=reality&sni=vistulacdn.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=qq#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D
 
-# configurations: 23
+# configurations: 18
