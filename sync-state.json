@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-29 / 07:57 (UTC)",
+  "updated_at": "2026-12-29 / 16:19 (UTC)",
   "etags": {
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt": "W/\"2c442b1797693bb49db2eb1a4bd92db518c4e4de095c6959d2b6e2372f08c30f\"",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt": "W/\"f2415c11517b28039ec47f3b4939d1c098ad4afdf4dca03ab9dba9aa5a5543b2\"",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt": "W/\"26c91244afb0c9286dbc228f0de6ff9d5f78dc6f2c14c6d57be01977a6044250\"",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt": "W/\"ebf9917d5a3f8fc6ea4989d7d5794312dbd7fec06bd3a6bcc5653762589bc0a5\""
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt": "W/\"47b0682efc442cdfbb445e61b7e3667185fa780567e80fda52d94a0f97cd149e\"",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt": "W/\"e1f9f7e114d8602476124de07d030c0b3a12e895dd62153487fbd40a0ee71b97\"",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt": "W/\"eb80737360cb6a7da41be2782bc35fb4a0232ef3e367b1c108eae08ee42c02bc\"",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt": "W/\"fa3d1cc786e45b1c8a979367f4195207223e6dcac89c2a07639a949f0329a52d\""
   },
   "sha256": {
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt": "bc07c9552c48e536a07fe5fe9ea2aa95e610b9b26a535a7b11972ae88b1afd8d",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt": "de82fa09afd41c344ebffcbed1c0dfbcc5a0a83ec3559ed473d376612ec104c8",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt": "9a78bb5de6b51d84691f7e8fafab61e63b9df4ae93dd16e4d885f8b0923f1d72",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt": "ae32a75d459410b39897e7ebc4ec2328a997b712bcbbfd40f49ff358a9f7d5e9"
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt": "259e4360e3a2ce5ebb304c01845a58be394a086d4779df2e58aeef759de81d5d",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_SS%2BAll_RUS.txt": "d2f0b7984d2dffb9fadf550eb2b649a1bcfe04f13c1701c0d94ca9531d5988b0",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-CIDR-RU-all.txt": "4d3eb399a4d0219b77effaf5011b8cd78bbe783db4722c5576d793e8cf59d145",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/WHITE-SNI-RU-all.txt": "c91cc046fe71d87cddb08990635a30de79221e23fa372755955c6637cee0fdfa"
   },
   "matches": {
-    "nl-configs.txt": 66,
-    "de-configs.txt": 23,
-    "us-configs.txt": 239,
-    "pl-configs.txt": 16
+    "nl-configs.txt": 17,
+    "de-configs.txt": 19,
+    "us-configs.txt": 165,
+    "pl-configs.txt": 6
   }
 }
