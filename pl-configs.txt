@@ -1,12 +1,9 @@
 # profile-title: 🇵🇱 Poland | Full (Black + White Lists)
 # profile-update-interval: 1
-# Date/Time: 2027-01-01 / 12:21 (UTC)
-vless://06285b43-b428-4512-9e49-715154406d4a@201.58.180.119:443?security=reality&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&type=tcp&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&fp=firefox&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?&security=reality&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07&fp=firefox&sni=plcdn-a1.msemse.ru&type=tcp&headerType=none&host=plcdn-a1.msemse.ru&path=%2F#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?encryption=none&security=reality&sni=plcdn-a1.msemse.ru&fp=random&flow=xtls-rprx-vision&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?security=reality&encryption=none&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&sid=58b281371fb21d07#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-hysteria2://8e45bf00-1479-42fc-93b4-2afea7940557@45.198.0.147:443?sni=pl.sk33t.lol#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@109.107.189.78:443?sni=arena-pl.lalibobi.online#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
-hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@arena-pl.lalibobi.online:443?sni=arena-pl.lalibobi.online#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
+# Date/Time: 2027-01-01 / 20:43 (UTC)
+vless://06285b43-b428-4512-9e49-715154406d4a@177.202.76.86:443?security=reality&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&type=tcp&fp=firefox&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+vless://cdd21509-9f2a-4835-a40f-448d2b4f1db7@45.154.58.159:8444?security=tls&sni=pl-344-3u6o.tunel-to-russia.site&alpn=h2%2Chttp%2F1.1&fp=firefox&type=xhttp&host=pl-344-3u6o.tunel-to-russia.site&path=%2Fxh&mode=auto#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D%20VK
+vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B%2ACIDR%5D%20VK
 
-# configurations: 7
+# configurations: 4
